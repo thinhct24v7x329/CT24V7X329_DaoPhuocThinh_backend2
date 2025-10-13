@@ -1,0 +1,32 @@
+{
+  "name": "ct24v7x329_daophuocthinh_backend2",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/thinhct24v7x329/CT24V7X329_DaoPhuocThinh_backend2#readme",
+  "bugs": {
+    "url": "https://github.com/thinhct24v7x329/CT24V7X329_DaoPhuocThinh_backend2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thinhct24v7x329/CT24V7X329_DaoPhuocThinh_backend2.git"
+  },
+  "license": "ISC",
+  "author": "Phuoc Thinh",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.37.0",
+    "eslint-config-prettier": "^10.1.8",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2"
+  }
+}
